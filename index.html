@@ -3,45 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simulador de Venda de PCs</title>
+    <title>Simulador de Venda de PCs - TECHSPACE</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
     <div id="game-container">
-        <h1>Simulador de Venda de PCs</h1>
+        <div id="content-overlay"> 
+            
+            <h1>TECHSPACE - Simulador de Venda de PCs</h1>
 
-        <div id="status">
-            <p>Dinheiro: $<span id="money">1000</span></p>
-            <p>Computadores Vendidos: <span id="sales-count">0</span></p>
-            <button id="reset-game">Recomeçar Jogo</button>
-        </div>
-
-        <hr>
-
-        <div id="shop-area">
-            <h2>Comprar Peças</h2>
-            <div id="parts-list" class="grid-container">
-                </div>
-            <p id="purchase-message"></p>
-        </div>
-
-        <hr>
-
-        <div id="build-area">
-            <h2>Montar PC Atual</h2>
-            <div id="current-pc">
-                <p>CPU: <span id="pc-cpu">Nenhuma</span></p>
-                <p>GPU: <span id="pc-gpu">Nenhuma</span></p>
-                <p>RAM: <span id="pc-ram">Nenhuma</span></p>
-                <p>Armazenamento: <span id="pc-storage">Nenhuma</span></p>
-                <p>Custo Total: $<span id="pc-cost">0</span></p>
+            <div id="status">
+                <p>Dinheiro: $<span id="money">1000</span></p>
+                <p>Vendas: <span id="sales-count">0</span></p>
+                <button id="reset-game" class="btn-danger">Recomeçar</button>
             </div>
-            <button id="sell-pc" disabled>Vender PC (Preço Estimado: $<span id="sell-price">0</span>)</button>
-            <button id="clear-pc">Limpar Montagem</button>
-            <p id="sale-message"></p>
-        </div>
 
+            <hr>
+
+            <div id="shop-area">
+                <h2>Comprar Peças - Estoque</h2>
+                <div id="parts-list" class="grid-container">
+                    </div>
+                <p id="purchase-message"></p>
+            </div>
+
+            <hr>
+
+            <div id="build-area">
+                <h2>Montar PC Gamer</h2>
+                <div id="current-pc" class="pc-build-card">
+                    <p>CPU: <span id="pc-cpu">Nenhuma</span></p>
+                    <p>GPU: <span id="pc-gpu">Nenhuma</span></p>
+                    <p>RAM: <span id="pc-ram">Nenhuma</span></p>
+                    <p>Armazenamento: <span id="pc-storage">Nenhuma</span></p>
+                    <p class="cost-info">Custo Total: $<span id="pc-cost">0</span></p>
+                </div>
+                
+                <button id="sell-pc" disabled class="btn-primary">
+                    Vender PC (Preço Estimado: $<span id="sell-price">0</span>)
+                </button>
+                <button id="clear-pc" class="btn-secondary">Limpar Montagem</button>
+                <p id="sale-message"></p>
+            </div>
+            
+        </div>
     </div>
 
     <script src="script.js"></script>
